@@ -23,6 +23,7 @@ export type Database = {
           created_at?: string
           updated_at?: string
         }
+        Relationships: []
       }
       stats: {
         Row: {
@@ -49,6 +50,7 @@ export type Database = {
           current_level?: number
           updated_at?: string
         }
+        Relationships: []
       }
       quests: {
         Row: {
@@ -93,6 +95,7 @@ export type Database = {
           created_at?: string
           updated_at?: string
         }
+        Relationships: []
       }
       quest_logs: {
         Row: {
@@ -119,6 +122,7 @@ export type Database = {
           xp_awarded?: number
           stat_category?: string
         }
+        Relationships: []
       }
       streaks: {
         Row: {
@@ -128,6 +132,7 @@ export type Database = {
           current_streak: number
           longest_streak: number
           last_completed_date: string | null
+          last_debuff_applied: string | null
           updated_at: string
         }
         Insert: {
@@ -137,6 +142,7 @@ export type Database = {
           current_streak?: number
           longest_streak?: number
           last_completed_date?: string | null
+          last_debuff_applied?: string | null
           updated_at?: string
         }
         Update: {
@@ -146,13 +152,15 @@ export type Database = {
           current_streak?: number
           longest_streak?: number
           last_completed_date?: string | null
+          last_debuff_applied?: string | null
           updated_at?: string
         }
+        Relationships: []
       }
     }
-    Views: Record<string, never>
-    Functions: Record<string, never>
-    Enums: Record<string, never>
-    CompositeTypes: Record<string, never>
+    Views: { [_ in never]: never }
+    Functions: { [_ in never]: never }
+    Enums: { [_ in never]: never }
+    CompositeTypes: { [_ in never]: never }
   }
 }

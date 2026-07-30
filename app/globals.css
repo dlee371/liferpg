@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  /* Base palette */
+  --color-background: #030712;
+  --color-foreground: #f9fafb;
+
+  /* Stat category colors — used as bg-physical, text-mental, border-financial, etc. */
+  --color-physical:        #22c55e;
+  --color-physical-dark:   #16a34a;
+  --color-physical-muted:  #14532d;
+
+  --color-mental:          #3b82f6;
+  --color-mental-dark:     #2563eb;
+  --color-mental-muted:    #1e3a5f;
+
+  --color-financial:       #eab308;
+  --color-financial-dark:  #ca8a04;
+  --color-financial-muted: #422006;
+
+  --color-spiritual:       #a855f7;
+  --color-spiritual-dark:  #9333ea;
+  --color-spiritual-muted: #3b0764;
+
+  /* Fonts (matched to what layout.tsx injects) */
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
